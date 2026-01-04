@@ -1,0 +1,14 @@
+C:\Users\kerem\Desktop\Ml\bin\Debug\net6.0-windows\MLImageClassifier.exe
+C:\Users\kerem\Desktop\Ml\bin\Debug\net6.0-windows\MLImageClassifier.deps.json
+C:\Users\kerem\Desktop\Ml\bin\Debug\net6.0-windows\MLImageClassifier.runtimeconfig.json
+C:\Users\kerem\Desktop\Ml\bin\Debug\net6.0-windows\MLImageClassifier.dll
+C:\Users\kerem\Desktop\Ml\bin\Debug\net6.0-windows\MLImageClassifier.pdb
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.AssemblyInfoInputs.cache
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.AssemblyInfo.cs
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.csproj.CoreCompileInputs.cache
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.dll
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\refint\MLImageClassifier.dll
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.pdb
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\MLImageClassifier.genruntimeconfig.cache
+C:\Users\kerem\Desktop\Ml\obj\Debug\net6.0-windows\ref\MLImageClassifier.dll
